@@ -233,3 +233,8 @@ write.csv(TidyData, StorageLocation, row.names=FALSE)
 
 #this way is easier to track all changes that you are doing in the file
 # you don't overight data
+
+
+git add .
+git commit -m "end HW"
+git push
